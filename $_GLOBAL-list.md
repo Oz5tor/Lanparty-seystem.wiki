@@ -1,3 +1,5 @@
+These variable are automaticly set in [**this file**](https://github.com/HLPF/Website-2017/blob/master/Include/CoreParts/global_settings.php).
+
 |$_GLOBAL['NAME']|Value Type|Used for|
 |---|---|---|
 |g_header_image|string|Filename for header-image.|
