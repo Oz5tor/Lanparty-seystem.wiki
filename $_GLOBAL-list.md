@@ -10,4 +10,7 @@ These variable are automaticly set in [**this file**](https://github.com/HLPF/We
 |MembershipPriceDiscountmonth|Integer|Month of which the membership-discount starts.|
 |OneAllActive|Boolean|If OneAll, for some reason, is down, used fall-back login.|
 |SendMailFrom|E-mail|Which e-mail should emails be sent from.|
-|SendMailFromName|String|Name of e-mail sender|
+|ChallongeApiKey|String|API key used for Challonge.com|
+|ChallongeSubDomain|String|Key for a Challonge.com community|
+|EventID|Integer|Ease of access to the current Event ID|
+|EventName|String|Ease of access to the current Event Name|
